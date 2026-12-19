@@ -1,0 +1,1440 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "profile": {
+    "fullName": "Carlos Eduardo de Lima Joaquim",
+    "shortBrand": "Carlos Eduardo",
+    "headline": {
+      "en": "Data Engineer & Python Developer at Ministry of Defense · M.Sc. Computer Science · Cybersecurity & Cloud",
+      "pt-BR": "Engenheiro de Dados & Desenvolvedor Python no Ministério da Defesa · Mestre em Ciência da Computação · Cibersegurança & Cloud"
+    },
+    "summaryParagraphs": [
+      {
+        "en": "Brazilian Army officer with over 25 years of progressive technology experience across Data Engineering, Data Science, Cybersecurity, Software Engineering, and DevOps. Currently serving at the Ministry of Defense (Project BIEG), leading the architecture and implementation of scalable ETL pipelines, Data Warehouses, and Data Marts that support strategic decision-making in inter-institutional environments.",
+        "pt-BR": "Oficial do Exército Brasileiro com mais de 25 anos de experiência progressiva em Engenharia de Dados, Ciência de Dados, Cibersegurança, Engenharia de Software e DevOps. Atualmente atua no Ministério da Defesa (Projeto BIEG), liderando a arquitetura e implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais."
+      },
+      {
+        "en": "Holds a Master of Science in Computer Science (Data Science / NLP) from the University of Brasília (UnB), a Bachelor's in Computer Information Systems (UFMS), and postgraduate specializations in Cryptography & Network Security (UFF) and Military Sciences (EsAO / EsAEx). Combines hands-on technical rigor in Python, Oracle Autonomous Database, OCI, AWS, Kubernetes, React, and Java with multidisciplinary leadership and data governance.",
+        "pt-BR": "Mestre em Ciência da Computação (Ciência de Dados / PLN) pela Universidade de Brasília (UnB), Bacharel em Sistemas de Informação (UFMS) e pós-graduado em Criptografia e Segurança de Redes (UFF) e Ciências Militares (EsAO / EsAEx). Combina rigor técnico em Python, Oracle Autonomous Database, OCI, AWS, Kubernetes, React e Java com liderança multidisciplinar e governança de dados."
+      }
+    ],
+    "contact": {
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "linkedin": "https://www.linkedin.com/in/eduardodelima/",
+      "github": "https://github.com/EduardoDeLima",
+      "scholar": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "lattes": "https://lattes.cnpq.br/6540951643128062"
+    }
+  },
+  "workAreas": [
+    {
+      "id": "data-engineering",
+      "name": {
+        "en": "Data Engineering & BI",
+        "pt-BR": "Engenharia de Dados & BI"
+      },
+      "summary": {
+        "en": "Scalable ETL pipelines, Data Warehouses, Data Marts, Oracle Autonomous Database, Pentaho, Spark, and Business Intelligence.",
+        "pt-BR": "Pipelines ETL escaláveis, Data Warehouses, Data Marts, Oracle Autonomous Database, Pentaho, Spark e Business Intelligence."
+      }
+    },
+    {
+      "id": "machine-learning-nlp",
+      "name": {
+        "en": "Machine Learning & NLP",
+        "pt-BR": "Machine Learning & PLN"
+      },
+      "summary": {
+        "en": "Deep learning, BERT semi-supervised document classification, sentiment analysis, PyTorch, and statistical modeling.",
+        "pt-BR": "Deep learning, classificação documental semi-supervisionada com BERT, análise de sentimentos, PyTorch e modelagem estatística."
+      }
+    },
+    {
+      "id": "cybersecurity-networks",
+      "name": {
+        "en": "Cybersecurity & Networks",
+        "pt-BR": "Cibersegurança & Redes"
+      },
+      "summary": {
+        "en": "Network defense, penetration testing, CSIRT incident response, cryptography, vulnerability assessment, and system hardening.",
+        "pt-BR": "Defesa de redes, testes de invasão, resposta a incidentes CSIRT, criptografia, avaliação de vulnerabilidades e hardening."
+      }
+    },
+    {
+      "id": "software-engineering",
+      "name": {
+        "en": "Software Engineering",
+        "pt-BR": "Engenharia de Software"
+      },
+      "summary": {
+        "en": "Full-stack web systems, Python, Java/Spring Boot, React, Next.js, Node.js, and archival document systems.",
+        "pt-BR": "Sistemas web full-stack, Python, Java/Spring Boot, React, Next.js, Node.js e sistemas arquivísticos."
+      }
+    },
+    {
+      "id": "devops-cloud",
+      "name": {
+        "en": "DevOps & Cloud",
+        "pt-BR": "DevOps & Nuvem"
+      },
+      "summary": {
+        "en": "Oracle Cloud Infrastructure (OCI), AWS, Azure, Kubernetes, high-availability server architecture, and database administration.",
+        "pt-BR": "Oracle Cloud Infrastructure (OCI), AWS, Azure, Kubernetes, arquitetura de alta disponibilidade e administração de bancos de dados."
+      }
+    },
+    {
+      "id": "leadership-defense",
+      "name": {
+        "en": "Defense Leadership & Governance",
+        "pt-BR": "Liderança & Governança"
+      },
+      "summary": {
+        "en": "Multidisciplinary command, ICT governance, risk management, strategic advising, and inter-institutional defense programs.",
+        "pt-BR": "Comando multidisciplinar, governança de TIC, gestão de riscos, assessoramento estratégico e programas interinstitucionais de defesa."
+      }
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-md-data-engineer",
+      "role": {
+        "en": "Data Engineer & Python Developer",
+        "pt-BR": "Engenheiro de Dados & Desenvolvedor Python"
+      },
+      "organization": {
+        "en": "Ministry of Defense (Ministério da Defesa) — Project BIEG",
+        "pt-BR": "Ministério da Defesa — Projeto BIEG"
+      },
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "period": {
+        "start": "2025-01",
+        "end": null
+      },
+      "description": {
+        "en": "Leads the design and implementation of scalable ETL data pipelines, Data Warehouses, and Data Marts supporting strategic defense analytics in multicultural and inter-institutional environments.",
+        "pt-BR": "Lidera o projeto e a implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais."
+      },
+      "highlights": [
+        {
+          "en": "Architected high-volume Oracle Autonomous Database and Python ETL pipelines integrating heterogeneous defense datasets.",
+          "pt-BR": "Arquitetou pipelines ETL em Python e Oracle Autonomous Database de alto volume integrando bases heterogêneas de defesa."
+        },
+        {
+          "en": "Unified DevOps practices, data governance, and information security compliance across multidisciplinary engineering teams.",
+          "pt-BR": "Unificou práticas de DevOps, governança de dados e conformidade de segurança da informação em equipes multidisciplinares."
+        }
+      ],
+      "workAreaIds": ["data-engineering", "software-engineering", "devops-cloud", "leadership-defense"]
+    },
+    {
+      "id": "exp-eb-data-react",
+      "role": {
+        "en": "Data Engineer, Python Developer & React Developer",
+        "pt-BR": "Engenheiro de Dados, Desenvolvedor Python & React"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro) — Data Engineering Division",
+        "pt-BR": "Exército Brasileiro — Divisão de Engenharia de Dados"
+      },
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "period": {
+        "start": "2021-04",
+        "end": "2025-01"
+      },
+      "description": {
+        "en": "Member of the Data Engineering Division, MicroStrategy Environment Manager, and Tupã System Developer. Delivered corporate data processing, analytical BI environments, NLP document classification workflows, and React/Python applications for strategic institutional programs.",
+        "pt-BR": "Membro da Divisão de Engenharia de Dados, Gestor do Ambiente MicroStrategy e Desenvolvedor do Sistema Tupã. Entregou processamento corporativo de dados, ambientes analíticos de BI, fluxos de classificação documental por PLN e aplicações em React/Python para programas institucionais estratégicos."
+      },
+      "highlights": [
+        {
+          "en": "Managed the corporate MicroStrategy BI environment and engineered Data Warehouses and Pentaho/Python ETL pipelines paired with Power BI analytics.",
+          "pt-BR": "Gerenciou o ambiente corporativo MicroStrategy e desenvolveu Data Warehouses e pipelines ETL em Pentaho/Python integrados a análises em Power BI."
+        },
+        {
+          "en": "Built and evolved the Tupã System using Python, React, Next.js, and Node.js alongside statistical modeling and pattern recognition.",
+          "pt-BR": "Desenvolveu e evoluiu o Sistema Tupã utilizando Python, React, Next.js e Node.js em conjunto com modelagem estatística e reconhecimento de padrões."
+        }
+      ],
+      "workAreaIds": ["data-engineering", "machine-learning-nlp", "software-engineering"]
+    },
+    {
+      "id": "exp-eb-java-sigadex",
+      "role": {
+        "en": "Systems Analyst & Java Developer",
+        "pt-BR": "Analista de Sistemas & Desenvolvedor Java"
+      },
+      "organization": {
+        "en": "Brazilian Army — SIGADEx Project",
+        "pt-BR": "Exército Brasileiro — Projeto SIGADEx"
+      },
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "period": {
+        "start": "2016-01",
+        "end": "2021-04"
+      },
+      "description": {
+        "en": "Core member of the SIGADEx Project, an enterprise archival management system controlling the entire institutional documentary collection from creation to final disposition.",
+        "pt-BR": "Membro do Projeto SIGADEx, sistema arquivístico corporativo voltado ao controle completo do acervo documental institucional da criação à destinação final."
+      },
+      "highlights": [
+        {
+          "en": "Developed secure Java and Spring Boot web modules with rigorous SQL injection and authentication hardening.",
+          "pt-BR": "Desenvolveu módulos web seguros em Java e Spring Boot com proteção rigorosa contra ataques de injeção SQL e falhas de autenticação."
+        },
+        {
+          "en": "Contributed statistical analysis and pattern recognition techniques to automate archival document classification.",
+          "pt-BR": "Contribuiu com análise estatística e reconhecimento de padrões para automatizar a classificação arquivística de documentos."
+        }
+      ],
+      "workAreaIds": ["software-engineering", "machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "exp-cdciber-csirt",
+      "role": {
+        "en": "Computer Security Incident Response Team (CSIRT) Member",
+        "pt-BR": "Membro da Equipe de Resposta a Incidentes de Segurança (CSIRT)"
+      },
+      "organization": {
+        "en": "Brazilian Army — Cyber Defense Center (CDCiber)",
+        "pt-BR": "Exército Brasileiro — Centro de Defesa Cibernética (CDCiber)"
+      },
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "period": {
+        "start": "2014-06",
+        "end": "2014-07"
+      },
+      "description": {
+        "en": "Executed real-time cyber incident analysis, forensic triage, and containment operations during major national security operations.",
+        "pt-BR": "Executou análise de incidentes cibernéticos em tempo real, triagem forense e ações de contenção em operações estratégicas nacionais."
+      },
+      "highlights": [
+        {
+          "en": "Performed incident handling, network traffic forensics, and rapid threat mitigation protocols.",
+          "pt-BR": "Realizou tratamento de incidentes, forense de tráfego de rede e protocolos rápidos de mitigação de ameaças."
+        }
+      ],
+      "workAreaIds": ["cybersecurity-networks", "leadership-defense"]
+    },
+    {
+      "id": "exp-eb-principal-infosec",
+      "role": {
+        "en": "Principal Information Security Analyst & DevOps Lead",
+        "pt-BR": "Analista Principal de Segurança da Informação & Líder DevOps"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro)",
+        "pt-BR": "Exército Brasileiro"
+      },
+      "location": {
+        "en": "Brasília, Federal District, Brazil",
+        "pt-BR": "Brasília, Distrito Federal, Brasil"
+      },
+      "period": {
+        "start": "2011-08",
+        "end": "2016-01"
+      },
+      "description": {
+        "en": "Led information security analysis, defensive architecture planning, incident response, cross-functional DevOps alignment, and mission-critical database administration.",
+        "pt-BR": "Liderou análise de segurança da informação, planejamento de medidas defensivas, resposta a incidentes, integração DevOps e administração de bancos de dados críticos."
+      },
+      "highlights": [
+        {
+          "en": "Managed Oracle, PostgreSQL, and MySQL database administration with high-availability hardening.",
+          "pt-BR": "Administrou bancos de dados Oracle, PostgreSQL e MySQL com arquitetura de alta disponibilidade e hardening."
+        },
+        {
+          "en": "Aligned development and operations teams under DevOps practices to accelerate secure software delivery.",
+          "pt-BR": "Alinhou equipes de desenvolvimento e operações com práticas DevOps para acelerar entregas seguras."
+        }
+      ],
+      "workAreaIds": ["cybersecurity-networks", "devops-cloud", "data-engineering", "leadership-defense"]
+    },
+    {
+      "id": "exp-eb-salvador-sec",
+      "role": {
+        "en": "Information Security Analyst & Network Manager",
+        "pt-BR": "Analista de Segurança da Informação & Gerente de Redes"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro)",
+        "pt-BR": "Exército Brasileiro"
+      },
+      "location": {
+        "en": "Salvador, Bahia, Brazil",
+        "pt-BR": "Salvador, Bahia, Brasil"
+      },
+      "period": {
+        "start": "2010-12",
+        "end": "2011-08"
+      },
+      "description": {
+        "en": "Directed network security architecture, perimeter defense, firewall governance, and enterprise infrastructure reliability.",
+        "pt-BR": "Dirigiu a arquitetura de segurança de redes, defesa de perímetro, governança de firewalls e confiabilidade da infraestrutura corporativa."
+      },
+      "highlights": [
+        {
+          "en": "Enforced vulnerability assessment routines, risk management policies, and Linux server hardening.",
+          "pt-BR": "Implementou rotinas de avaliação de vulnerabilidades, políticas de gestão de riscos e hardening de servidores Linux."
+        }
+      ],
+      "workAreaIds": ["cybersecurity-networks", "devops-cloud"]
+    },
+    {
+      "id": "exp-eb-undergrad-student",
+      "role": {
+        "en": "Officer Training Student (EsAEx)",
+        "pt-BR": "Aluno do Curso de Formação de Oficiais (EsAEx)"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro)",
+        "pt-BR": "Exército Brasileiro"
+      },
+      "location": {
+        "en": "Salvador, Bahia, Brazil",
+        "pt-BR": "Salvador, Bahia, Brasil"
+      },
+      "period": {
+        "start": "2010-03",
+        "end": "2010-11"
+      },
+      "description": {
+        "en": "Full-time on-site officer formation program at the Brazilian Army Administration School (EsAEx), combining military leadership studies with applied information technology research.",
+        "pt-BR": "Curso presencial em tempo integral de formação de oficiais na Escola de Administração do Exército (EsAEx), combinando estudos de liderança militar com pesquisa aplicada em tecnologia da informação."
+      },
+      "highlights": [],
+      "workAreaIds": ["leadership-defense"]
+    },
+    {
+      "id": "exp-eb-cg-sec-dev",
+      "role": {
+        "en": "Information Security Analyst, Network Manager & Development Analyst",
+        "pt-BR": "Analista de Segurança da Informação, Gerente de Redes & Analista de Desenvolvimento"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro)",
+        "pt-BR": "Exército Brasileiro"
+      },
+      "location": {
+        "en": "Campo Grande, Mato Grosso do Sul, Brazil",
+        "pt-BR": "Campo Grande, Mato Grosso do Sul, Brasil"
+      },
+      "period": {
+        "start": "2004-07",
+        "end": "2010-02"
+      },
+      "description": {
+        "en": "Combined network management, security operations, virtualization, and internal software development across regional military command infrastructure.",
+        "pt-BR": "Combinou gestão de redes, operações de segurança, virtualização e desenvolvimento de sistemas internos para a infraestrutura do comando militar regional."
+      },
+      "highlights": [
+        {
+          "en": "Administered Red Hat Linux servers, VMware virtualization, network load balancing, and VoIP communications.",
+          "pt-BR": "Administrou servidores Red Hat Linux, virtualização VMware, balanceamento de carga de rede e comunicações VoIP."
+        }
+      ],
+      "workAreaIds": ["cybersecurity-networks", "software-engineering", "devops-cloud"]
+    },
+    {
+      "id": "exp-eb-netadmin",
+      "role": {
+        "en": "Network Administrator",
+        "pt-BR": "Administrador de Redes"
+      },
+      "organization": {
+        "en": "Brazilian Army (Exército Brasileiro)",
+        "pt-BR": "Exército Brasileiro"
+      },
+      "location": {
+        "en": "Campo Grande, Mato Grosso do Sul, Brazil",
+        "pt-BR": "Campo Grande, Mato Grosso do Sul, Brasil"
+      },
+      "period": {
+        "start": "2000-01",
+        "end": "2004-07"
+      },
+      "description": {
+        "en": "Operated core institutional networks, Unix/Linux and Windows server infrastructure, routing, and network monitoring.",
+        "pt-BR": "Operou redes institucionais, infraestrutura de servidores Unix/Linux e Windows, roteamento e monitoramento de desempenho."
+      },
+      "highlights": [
+        {
+          "en": "Established baseline operational availability and network performance management procedures.",
+          "pt-BR": "Estabeleceu procedimentos de disponibilidade operacional e gerenciamento de desempenho de redes."
+        }
+      ],
+      "workAreaIds": ["cybersecurity-networks", "devops-cloud"]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-unb-msc",
+      "degree": {
+        "en": "Master of Science (M.Sc.) in Computer Science",
+        "pt-BR": "Mestrado em Ciência da Computação"
+      },
+      "institution": {
+        "en": "University of Brasília (Universidade de Brasília — UnB)",
+        "pt-BR": "Universidade de Brasília (UnB)"
+      },
+      "period": {
+        "start": "2020-09",
+        "end": "2022-04"
+      },
+      "thesis": {
+        "en": "Dissertation: BERT self-learning approach with limited labels for document classification of a Brazilian Army's administrative documentary set.",
+        "pt-BR": "Dissertação: Abordagem de autoaprendizado com BERT e rótulos limitados para classificação de documentos do acervo administrativo do Exército Brasileiro."
+      },
+      "workAreaIds": ["machine-learning-nlp", "data-engineering", "software-engineering"]
+    },
+    {
+      "id": "edu-esao",
+      "degree": {
+        "en": "Postgraduate Degree — Military Science and Operational Studies",
+        "pt-BR": "Pós-Graduação — Ciências Militares e Estudos Operacionais"
+      },
+      "institution": {
+        "en": "Escola de Aperfeiçoamento de Oficiais (EsAO)",
+        "pt-BR": "Escola de Aperfeiçoamento de Oficiais (EsAO)"
+      },
+      "period": {
+        "start": "2018-02",
+        "end": "2019-02"
+      },
+      "workAreaIds": ["leadership-defense"]
+    },
+    {
+      "id": "edu-esaex",
+      "degree": {
+        "en": "Postgraduate Degree — Complementary Applications in Military Science",
+        "pt-BR": "Pós-Graduação — Aplicações Complementares às Ciências Militares"
+      },
+      "institution": {
+        "en": "Escola de Administração do Exército (EsAEx)",
+        "pt-BR": "Escola de Administração do Exército (EsAEx)"
+      },
+      "period": {
+        "start": "2010",
+        "end": "2011"
+      },
+      "thesis": {
+        "en": "Final Paper: Biometrics applied to sensitive areas of military units.",
+        "pt-BR": "Trabalho Final: Biometria aplicada a áreas sensíveis de organizações militares."
+      },
+      "workAreaIds": ["cybersecurity-networks", "leadership-defense"]
+    },
+    {
+      "id": "edu-uff-crypto",
+      "degree": {
+        "en": "Postgraduate Degree — Cryptography and Network Security",
+        "pt-BR": "Pós-Graduação — Criptografia e Segurança de Redes"
+      },
+      "institution": {
+        "en": "Universidade Federal Fluminense (UFF)",
+        "pt-BR": "Universidade Federal Fluminense (UFF)"
+      },
+      "period": {
+        "start": "2007",
+        "end": "2009"
+      },
+      "thesis": {
+        "en": "Final Paper: Wireless Intrusion Detection System — Neural Networks Applied to Wireless Device Location.",
+        "pt-BR": "Trabalho Final: Sistema de Detecção de Intrusão Sem Fio — Redes Neurais Aplicadas à Localização de Dispositivos."
+      },
+      "workAreaIds": ["cybersecurity-networks", "machine-learning-nlp"]
+    },
+    {
+      "id": "edu-ufms-bsc",
+      "degree": {
+        "en": "Bachelor of Science in Computer Information Systems (B.Sc. CIS)",
+        "pt-BR": "Bacharelado em Sistemas de Informação"
+      },
+      "institution": {
+        "en": "Universidade Federal de Mato Grosso do Sul (UFMS)",
+        "pt-BR": "Universidade Federal de Mato Grosso do Sul (UFMS)"
+      },
+      "period": {
+        "start": "2002",
+        "end": "2005"
+      },
+      "thesis": {
+        "en": "Undergraduate Thesis: Fuzzy Neural Network with Distinguishable and Interactive T-norms.",
+        "pt-BR": "Monografia: Rede Neural Fuzzy com T-normas Distinguíveis e Interativas."
+      },
+      "workAreaIds": ["software-engineering", "machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "edu-geo-meireles",
+      "degree": {
+        "en": "High School",
+        "pt-BR": "Ensino Médio"
+      },
+      "institution": {
+        "en": "GEO Meireles",
+        "pt-BR": "GEO Meireles"
+      },
+      "period": {
+        "start": "1996",
+        "end": "1998"
+      },
+      "thesis": {
+        "en": "Activities and societies: Computer Programming Club.",
+        "pt-BR": "Atividades e grupos: Clube de Programação de Computadores."
+      },
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "edu-rui-barbosa",
+      "degree": {
+        "en": "Secondary School",
+        "pt-BR": "Ensino Fundamental / Médio"
+      },
+      "institution": {
+        "en": "Escola Estadual Rui Barbosa",
+        "pt-BR": "Escola Estadual Rui Barbosa"
+      },
+      "period": {
+        "start": "1995",
+        "end": "1995"
+      },
+      "thesis": {
+        "en": "Activities and societies: Karate Daido Juku, Basketball.",
+        "pt-BR": "Atividades e grupos: Karatê Daido Juku, Basquete."
+      },
+      "workAreaIds": ["leadership-defense"]
+    },
+    {
+      "id": "edu-cmf",
+      "degree": {
+        "en": "Military Secondary Education",
+        "pt-BR": "Ensino Básico Militar"
+      },
+      "institution": {
+        "en": "Colégio Militar de Fortaleza",
+        "pt-BR": "Colégio Militar de Fortaleza"
+      },
+      "period": {
+        "start": "1991",
+        "end": "1994"
+      },
+      "thesis": {
+        "en": "Activities and societies: Kung-Fu Training, Infantry.",
+        "pt-BR": "Atividades e grupos: Treinamento de Kung-Fu, Infantaria."
+      },
+      "workAreaIds": ["leadership-defense"]
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "skill-data-eng",
+      "name": {
+        "en": "Data Engineering, Databases & BI",
+        "pt-BR": "Engenharia de Dados, Bancos de Dados & BI"
+      },
+      "items": [
+        "Data Engineering",
+        "Oracle Autonomous Database",
+        "Oracle",
+        "PostgreSQL",
+        "MySQL",
+        "SQL",
+        "Databases",
+        "Databases High Availability",
+        "Extract, Transform, Load (ETL)",
+        "Data Warehouses & Data Marts",
+        "Pentaho Data Integration",
+        "Apache Spark (PySpark)",
+        "Data Visualization",
+        "Power BI (DAX)",
+        "MicroStrategy Workstation",
+        "Integration"
+      ],
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "skill-ml-nlp",
+      "name": {
+        "en": "Data Science, Machine Learning & NLP",
+        "pt-BR": "Ciência de Dados, Machine Learning & PLN"
+      },
+      "items": [
+        "Data Science",
+        "Data Analytics",
+        "Analytical Skills",
+        "Statistics",
+        "Pattern Recognition",
+        "Deep Learning & PyTorch",
+        "BERT & Transformers",
+        "Natural Language Processing (NLP)",
+        "Multilabel Text Classification",
+        "Sentiment Analysis",
+        "Keras",
+        "R"
+      ],
+      "workAreaIds": ["machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "skill-cybersec",
+      "name": {
+        "en": "Cybersecurity & Network Engineering",
+        "pt-BR": "Cibersegurança & Engenharia de Redes"
+      },
+      "items": [
+        "Information Security",
+        "Network Security",
+        "Security",
+        "Firewalls",
+        "Incident Response",
+        "Incident Handling",
+        "Incident Analysis",
+        "Vulnerability Assessment",
+        "Penetration Testing (Pentest)",
+        "Computer Forensics",
+        "Hardening",
+        "Cryptography",
+        "Networking",
+        "Network Administration",
+        "Network Load Balancing",
+        "Network Performance Management",
+        "Network Management Applications",
+        "VoIP",
+        "Risk Management"
+      ],
+      "workAreaIds": ["cybersecurity-networks"]
+    },
+    {
+      "id": "skill-software",
+      "name": {
+        "en": "Programming & Full-Stack Engineering",
+        "pt-BR": "Programação & Engenharia Full-Stack"
+      },
+      "items": [
+        "Python",
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Java",
+        "Spring Boot",
+        "C",
+        "C++",
+        "PHP",
+        "Wikimedia",
+        "Twelve-Factor App Architecture",
+        "Scrum & UX Strategy"
+      ],
+      "workAreaIds": ["software-engineering", "data-engineering"]
+    },
+    {
+      "id": "skill-devops-cloud",
+      "name": {
+        "en": "Cloud Infrastructure & DevOps",
+        "pt-BR": "Infraestrutura em Nuvem & DevOps"
+      },
+      "items": [
+        "Oracle Cloud Infrastructure (OCI)",
+        "AWS Cloud Architecture",
+        "Microsoft Azure",
+        "Kubernetes",
+        "DigitalOcean",
+        "High Availability Architecture",
+        "Server Architecture",
+        "Infrastructure",
+        "Operating Systems",
+        "Linux",
+        "Red Hat Linux",
+        "Windows",
+        "Virtualization",
+        "VMware"
+      ],
+      "workAreaIds": ["devops-cloud"]
+    },
+    {
+      "id": "skill-governance",
+      "name": {
+        "en": "Leadership & ICT Governance",
+        "pt-BR": "Liderança & Governança de TIC"
+      },
+      "items": [
+        "Governance",
+        "ICT Governance",
+        "Data Governance",
+        "Multidisciplinary Team Leadership",
+        "Strategic Advisory",
+        "Operational Resilience"
+      ],
+      "workAreaIds": ["leadership-defense"]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-oracle-adb-2025",
+      "title": {
+        "en": "Oracle Autonomous Database Cloud 2025 Certified Professional",
+        "pt-BR": "Oracle Autonomous Database Cloud 2025 Certified Professional"
+      },
+      "issuer": "Oracle",
+      "issuedDate": "2025-10",
+      "credentialId": "322927369OADBC25CP",
+      "workAreaIds": ["data-engineering", "devops-cloud"]
+    },
+    {
+      "id": "cert-oracle-oci-2025",
+      "title": {
+        "en": "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+        "pt-BR": "Oracle Cloud Infrastructure 2025 Certified Foundations Associate"
+      },
+      "issuer": "Oracle",
+      "issuedDate": "2025-10",
+      "credentialId": "322927369OCI25FNDCFA",
+      "workAreaIds": ["devops-cloud", "data-engineering"]
+    },
+    {
+      "id": "cert-oracle-ds-2025",
+      "title": {
+        "en": "Oracle Cloud Infrastructure Data Science Professional",
+        "pt-BR": "Oracle Cloud Infrastructure Data Science Professional"
+      },
+      "issuer": "Oracle",
+      "issuedDate": "2025-10",
+      "credentialId": "322927369OCI25DSOCP",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering", "devops-cloud"]
+    },
+    {
+      "id": "cert-aws-architecting",
+      "title": {
+        "en": "AWS Academy Graduate — AWS Academy Cloud Architecting",
+        "pt-BR": "AWS Academy Graduate — AWS Academy Cloud Architecting"
+      },
+      "issuer": "Amazon Web Services (AWS)",
+      "issuedDate": "2024-12",
+      "workAreaIds": ["devops-cloud"]
+    },
+    {
+      "id": "cert-pentest-eb",
+      "title": {
+        "en": "Penetration Testing Sector Internship (Estágio Setorial de Teste de Penetração)",
+        "pt-BR": "Estágio Setorial de Teste de Penetração (Pentest)"
+      },
+      "issuer": "Brazilian Army (Exército Brasileiro)",
+      "issuedDate": "2023-12",
+      "credentialId": "656f4736-e274-4f8a-932a-c032c0a80174",
+      "workAreaIds": ["cybersecurity-networks"]
+    },
+    {
+      "id": "cert-deep-learning-pytorch",
+      "title": {
+        "en": "Deep Learning with PyTorch Program",
+        "pt-BR": "Formação Deep Learning com Pytorch"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-05",
+      "credentialId": "8e408b02-d3cb-45ac-94a5-1b57d72b87fa",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-advanced-ml-track",
+      "title": {
+        "en": "Advanced Machine Learning Track",
+        "pt-BR": "Track Machine Learning Avançada"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-05",
+      "credentialId": "2143f36e-a6fd-4d4b-a757-bac5d5f7f72a",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-spark-python",
+      "title": {
+        "en": "Apache Spark with Python",
+        "pt-BR": "Apache Spark com Python"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-05",
+      "credentialId": "30302974-21af-477c-a15e-4eef2258a544",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-data-science-alura",
+      "title": {
+        "en": "Data Science",
+        "pt-BR": "Data Science"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-05",
+      "credentialId": "e21077f1-836c-4510-911f-d21b54cf4dc6",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "cert-statistics-python",
+      "title": {
+        "en": "Statistics with Python",
+        "pt-BR": "Estatística com Python"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-05",
+      "credentialId": "ab3e48dc-01b7-4307-af86-918c7289509d",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "cert-statistics-freq-measures",
+      "title": {
+        "en": "Statistics with Python: Frequencies and Measures",
+        "pt-BR": "Estatística com Python: frequências e medidas"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-04",
+      "credentialId": "0ca53ff5-8522-42e1-9452-0dc0f790a867",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "cert-k8s-digitalocean",
+      "title": {
+        "en": "Kubernetes at Digital Ocean: Managing Containerized Applications",
+        "pt-BR": "Kubernetes na DigitalOcean: Gerenciando Aplicações Containerizadas"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-04",
+      "credentialId": "b151076d-32f0-4284-8ce8-ee0ad42dab4a",
+      "workAreaIds": ["devops-cloud"]
+    },
+    {
+      "id": "cert-k8s-deployments-volumes",
+      "title": {
+        "en": "Kubernetes: Deployments, Volumes and Scalability",
+        "pt-BR": "Kubernetes: Deployments, Volumes e Escalabilidade"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-04",
+      "credentialId": "83fedb88-c166-4fb0-9058-9946ff4cd956",
+      "workAreaIds": ["devops-cloud"]
+    },
+    {
+      "id": "cert-k8s-pods-services",
+      "title": {
+        "en": "Kubernetes: Pods, Services and ConfigMaps",
+        "pt-BR": "Kubernetes: Pods, Services e ConfigMaps"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-04",
+      "credentialId": "ab07887b-d7ae-4bdb-941b-cca3c9f5bb42",
+      "workAreaIds": ["devops-cloud"]
+    },
+    {
+      "id": "cert-sql-oracle-db",
+      "title": {
+        "en": "SQL with Oracle Database: Manipulate and Query Data",
+        "pt-BR": "SQL com Oracle Database: manipule e consulte dados"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-02",
+      "credentialId": "baec9f4d-2444-449e-994c-852f6bb158f9",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-microstrategy-program",
+      "title": {
+        "en": "MicroStrategy Workstation Program",
+        "pt-BR": "Formação MicroStrategy Workstation"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-01",
+      "credentialId": "8b0052bf-63d1-4c83-8b09-5b38fc62d023",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-microstrategy-presentation",
+      "title": {
+        "en": "MicroStrategy Workstation: Building a Presentation",
+        "pt-BR": "MicroStrategy Workstation: elaborando uma apresentação"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-01",
+      "credentialId": "f42930fb-7f61-460c-99c6-9dcd76c8b861",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-react-js",
+      "title": {
+        "en": "React: Developing with JavaScript",
+        "pt-BR": "React: desenvolvendo com JavaScript"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2023-01",
+      "credentialId": "cb3d76f1-d1c1-42f7-b680-82a502c01fc9",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-microstrategy-metrics",
+      "title": {
+        "en": "MicroStrategy Workstation: Transformations and Metrics",
+        "pt-BR": "MicroStrategy Workstation: transformações e métricas"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-12",
+      "credentialId": "f1f2add2-c603-4b5e-8eac-5ca03d461c1b",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-microstrategy-intro",
+      "title": {
+        "en": "MicroStrategy Workstation: Getting to Know the Tool",
+        "pt-BR": "MicroStrategy Workstation: conhecendo a ferramenta"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-12",
+      "credentialId": "35cc4ad6-da7b-40f1-97bb-dd5d4ce334b1",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-powerbi-dax",
+      "title": {
+        "en": "Power BI: Understanding DAX Formulas",
+        "pt-BR": "Power BI: entendendo as fórmulas DAX"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "0b76cc62-3ec9-4ded-8075-46d2b212c79a",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-powerbi-visuals",
+      "title": {
+        "en": "Power BI: Exploring Visual Resources",
+        "pt-BR": "Power BI: explorando recursos visuais"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "ef721253-cf2a-4776-b723-293fa7a9fdf2",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-powerbi-reports",
+      "title": {
+        "en": "Report Analysis with Power BI: Generating Business Reports",
+        "pt-BR": "Report Analysis com Power BI: gerando relatórios empresariais"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "1c341d7f-b829-4ec4-b872-3b7f7421f869",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-bi-data-warehouse",
+      "title": {
+        "en": "Business Intelligence: Working with Data Warehouses",
+        "pt-BR": "Business Intelligence: trabalhando com Data Warehouse"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "f69455bb-4a1f-49e0-a5e9-994ba034aef1",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-pentaho-transformations",
+      "title": {
+        "en": "ETL Transformations: Pentaho Data Integration",
+        "pt-BR": "Transformação com ETL: Pentaho Data Integration"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "9700068d-02c2-4978-8c03-8c901c752d24",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-pentaho-models",
+      "title": {
+        "en": "ETL Models: Pentaho Data Integration",
+        "pt-BR": "Modelos de ETL: Pentaho Data Integration"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-08",
+      "credentialId": "eac01acc-2269-494f-b384-f19737e98c4d",
+      "workAreaIds": ["data-engineering"]
+    },
+    {
+      "id": "cert-twelve-factor-app",
+      "title": {
+        "en": "The Twelve-Factor App: Methodology for Building Robust Applications",
+        "pt-BR": "The Twelve-Factor App: Metodologia para construção de aplicações robustas"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2022-07",
+      "credentialId": "a0a4218b-508c-4e9c-b48d-021815d75f48",
+      "workAreaIds": ["software-engineering", "devops-cloud"]
+    },
+    {
+      "id": "cert-nlp-multilabel",
+      "title": {
+        "en": "Multilabel Text Classification: Multiple Contexts in NLP",
+        "pt-BR": "Classificação multilabel de textos: múltiplos contextos em NLP"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2020-03",
+      "credentialId": "f82d7c7f-9146-4f1c-afe6-563a8d96ddb6",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-nlp-part-1",
+      "title": {
+        "en": "Natural Language Part 1: Introduction to NLP with Sentiment Analysis",
+        "pt-BR": "Linguagem Natural Parte 1: Introdução à NLP com Análise de Sentimento"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2020-03",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-nlp-part-2",
+      "title": {
+        "en": "Natural Language Part 2: Continuing with Sentiment Analysis",
+        "pt-BR": "Linguagem Natural Parte 2: Continuando com a Análise de Sentimento"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2020-03",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-ml-unsupervised",
+      "title": {
+        "en": "Machine Learning: Introduction to Unsupervised Algorithms",
+        "pt-BR": "Machine Learning: Introdução a Algoritmos Não Supervisionados"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2020-03",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-deep-learning-keras",
+      "title": {
+        "en": "Deep Learning Part 1: Introduction with Keras",
+        "pt-BR": "Deep Learning Parte 1: Introdução com Keras"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2020-03",
+      "workAreaIds": ["machine-learning-nlp"]
+    },
+    {
+      "id": "cert-spring-boot",
+      "title": {
+        "en": "Spring Boot: Agility in Java Development with Spring",
+        "pt-BR": "Spring Boot: Agilidade no desenvolvimento Java com Spring"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-12",
+      "credentialId": "679f1358-e500-469d-a020-6b5e2aef2d81",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-spring-mvc",
+      "title": {
+        "en": "Spring MVC I: Creating Web Applications",
+        "pt-BR": "Spring MVC I: Criando aplicações web"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-09",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-scrum-agility",
+      "title": {
+        "en": "Scrum: Agility in Your Project",
+        "pt-BR": "Scrum: agilidade em seu projeto"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-07",
+      "credentialId": "9ef45963-aa99-436e-b28f-0e8a29f2b606",
+      "workAreaIds": ["software-engineering", "leadership-defense"]
+    },
+    {
+      "id": "cert-ux-strategy",
+      "title": {
+        "en": "UX Strategy: Diverging and Converging Ideas",
+        "pt-BR": "UX Strategy: divergindo e afunilando ideias"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-07",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-java-web-security",
+      "title": {
+        "en": "Java Web Security: Preventing SQL Injection, Brute Force & Other Attacks",
+        "pt-BR": "Segurança web em Java: Evitando SQL Injection, força bruta e outros ataques"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-07",
+      "workAreaIds": ["cybersecurity-networks", "software-engineering"]
+    },
+    {
+      "id": "cert-ux-axure-refinement",
+      "title": {
+        "en": "UX Design with Axure: App Prototype Refinement",
+        "pt-BR": "UX Design com Axure: aprimoramento de protótipo para App"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-07",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-ux-axure-part-1",
+      "title": {
+        "en": "UX Design with Axure Part 1: Mobile App Prototype",
+        "pt-BR": "UX Design com Axure parte 1: protótipo para App mobile"
+      },
+      "issuer": "Alura",
+      "issuedDate": "2018-07",
+      "workAreaIds": ["software-engineering"]
+    },
+    {
+      "id": "cert-ef-c2",
+      "title": {
+        "en": "EF Level 16 — Upper Advanced (CEFR Level C2)",
+        "pt-BR": "EF Level 16 — Avançado Superior (CEFR Nível C2)"
+      },
+      "issuer": "EF",
+      "issuedDate": "2018-05",
+      "workAreaIds": [
+        "data-engineering",
+        "machine-learning-nlp",
+        "cybersecurity-networks",
+        "software-engineering",
+        "devops-cloud",
+        "leadership-defense"
+      ]
+    },
+    {
+      "id": "cert-duolingo-expert",
+      "title": {
+        "en": "Duolingo English Fluency: Expert (Estimated)",
+        "pt-BR": "Duolingo English Fluency: Especialista (Estimado)"
+      },
+      "issuer": "Duolingo",
+      "issuedDate": "2016-03",
+      "workAreaIds": [
+        "data-engineering",
+        "machine-learning-nlp",
+        "cybersecurity-networks",
+        "software-engineering",
+        "devops-cloud",
+        "leadership-defense"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-bieg",
+      "title": {
+        "en": "Project BIEG — Strategic Defense Business Intelligence & Data Platform",
+        "pt-BR": "Projeto BIEG — Plataforma Estratégica de Inteligência e Dados de Defesa"
+      },
+      "role": {
+        "en": "Lead Data Engineer & Python Developer",
+        "pt-BR": "Engenheiro de Dados Líder & Desenvolvedor Python"
+      },
+      "description": {
+        "en": "Inter-institutional data warehousing, ETL orchestration, and strategic analytics infrastructure serving senior decision-makers at the Ministry of Defense.",
+        "pt-BR": "Infraestrutura interinstitucional de Data Warehouse, orquestração ETL e análises estratégicas para apoio à alta gestão no Ministério da Defesa."
+      },
+      "technologies": ["Python", "Oracle Autonomous Database", "OCI", "ETL", "Data Governance"],
+      "workAreaIds": ["data-engineering", "devops-cloud", "leadership-defense"]
+    },
+    {
+      "id": "proj-tupa-microstrategy",
+      "title": {
+        "en": "Tupã System & Corporate MicroStrategy BI Environment",
+        "pt-BR": "Sistema Tupã & Ambiente Corporativo MicroStrategy"
+      },
+      "role": {
+        "en": "Data Engineer, Python & React Developer · MicroStrategy Environment Manager (Apr 2021 – Jan 2025)",
+        "pt-BR": "Engenheiro de Dados, Desenvolvedor Python & React · Gestor de Ambiente MicroStrategy (Abr 2021 – Jan 2025)"
+      },
+      "description": {
+        "en": "Full-time on-site initiative within the Brazilian Army Data Engineering Division in Brasília. Developed the Tupã System with Python and React while managing the institutional MicroStrategy BI environment, ETL pipelines, and enterprise analytics delivery.",
+        "pt-BR": "Iniciativa presencial em tempo integral na Divisão de Engenharia de Dados do Exército Brasileiro em Brasília. Desenvolveu o Sistema Tupã em Python e React enquanto gerenciava o ambiente institucional MicroStrategy, pipelines ETL e entregas de analytics corporativo."
+      },
+      "technologies": ["Python", "React", "MicroStrategy", "ETL", "Data Engineering", "Node.js"],
+      "workAreaIds": ["data-engineering", "software-engineering", "devops-cloud"]
+    },
+    {
+      "id": "proj-sigadex",
+      "title": {
+        "en": "SIGADEx — Archival Document Management System",
+        "pt-BR": "SIGADEx — Sistema Informatizado de Gestão Arquivística de Documentos"
+      },
+      "role": {
+        "en": "Systems Analyst & Java Developer",
+        "pt-BR": "Analista de Sistemas & Desenvolvedor Java"
+      },
+      "description": {
+        "en": "Enterprise lifecycle control platform for the Brazilian Army's documentary collection, later complemented by BERT-based automated document classification research.",
+        "pt-BR": "Plataforma corporativa para controle do ciclo de vida do acervo documental do Exército Brasileiro, posteriormente complementada por pesquisa de classificação automática via BERT."
+      },
+      "technologies": ["Java", "Spring Boot", "PostgreSQL", "BERT", "NLP"],
+      "workAreaIds": ["software-engineering", "machine-learning-nlp"]
+    },
+    {
+      "id": "proj-apache-ssl",
+      "title": {
+        "en": "Apache SSL Developer & Unix Application Servers",
+        "pt-BR": "Gerenciador Apache SSL & Servidores de Aplicação Unix"
+      },
+      "role": {
+        "en": "Infrastructure & Security Engineer",
+        "pt-BR": "Engenheiro de Infraestrutura e Segurança"
+      },
+      "description": {
+        "en": "Self-signed certificate management tooling for SSL-only Apache deployments and hardened application server stacks on Unix-based operating systems.",
+        "pt-BR": "Ferramental de gestão de certificados autoassinados para implantações Apache exclusivamente SSL e pilhas endurecidas de servidores de aplicação em sistemas Unix."
+      },
+      "technologies": ["Apache", "OpenSSL", "Linux", "Hardening", "Cryptography"],
+      "workAreaIds": ["cybersecurity-networks", "devops-cloud"]
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-jupyter-debugging",
+      "kind": {
+        "en": "Technical Article",
+        "pt-BR": "Artigo Técnico"
+      },
+      "title": {
+        "en": "5 Game-Changing Tips for Debugging Jupyter Notebooks",
+        "pt-BR": "5 Dicas Transformadoras para Depurar Jupyter Notebooks"
+      },
+      "authors": "Carlos Eduardo de Lima Joaquim",
+      "venue": {
+        "en": "LinkedIn Pulse, October 2025",
+        "pt-BR": "LinkedIn Pulse, Outubro de 2025"
+      },
+      "year": 2025,
+      "url": "https://www.linkedin.com/pulse/5-game-changing-tips-debugging-jupyter-notebooks-de-lima-joaquim-agcjf",
+      "workAreaIds": ["data-engineering", "machine-learning-nlp", "software-engineering"]
+    },
+    {
+      "id": "pub-lion-bert",
+      "kind": {
+        "en": "Conference Paper",
+        "pt-BR": "Artigo em Conferência"
+      },
+      "title": {
+        "en": "BERT Self-Learning Approach with Limited Labels for Document Classification",
+        "pt-BR": "BERT Self-Learning Approach with Limited Labels for Document Classification"
+      },
+      "authors": "C. E. L. Joaquim, T. P. Faleinos",
+      "venue": {
+        "en": "Learning and Intelligent Optimization (LION 16)",
+        "pt-BR": "Learning and Intelligent Optimization (LION 16)"
+      },
+      "year": 2023,
+      "url": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering"]
+    },
+    {
+      "id": "pub-unb-dissertation",
+      "kind": {
+        "en": "Master's Dissertation",
+        "pt-BR": "Dissertação de Mestrado"
+      },
+      "title": {
+        "en": "BERT Self-Learning Approach with Limited Labels for Document Classification of a Brazilian Army's Administrative Documentary Set",
+        "pt-BR": "Abordagem de Autoaprendizado BERT com Rótulos Limitados para Classificação Documental do Acervo Administrativo do Exército Brasileiro"
+      },
+      "authors": "Carlos Eduardo de Lima Joaquim",
+      "venue": {
+        "en": "University of Brasília (UnB)",
+        "pt-BR": "Universidade de Brasília (UnB)"
+      },
+      "year": 2022,
+      "url": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "workAreaIds": ["machine-learning-nlp", "data-engineering", "leadership-defense"]
+    },
+    {
+      "id": "pub-covid-sentiment",
+      "kind": {
+        "en": "Journal Article",
+        "pt-BR": "Artigo em Periódico"
+      },
+      "title": {
+        "en": "Sentiment Analysis of the Brazilian Population During the COVID-19 Pandemic as a Tool for Exploring Psychosocial Expression in Cyberspace",
+        "pt-BR": "Análise de sentimentos da população brasileira durante a pandemia de COVID-19 como ferramenta de exploração da expressão psicossocial no espaço cibernético"
+      },
+      "authors": "C. E. de Lima Joaquim, C. H. M. Barbosa, E. Ishikawa",
+      "venue": {
+        "en": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI)",
+        "pt-BR": "Revista Ibérica de Sistemas e Tecnologias de Informação (RISTI)"
+      },
+      "year": 2021,
+      "url": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "workAreaIds": ["machine-learning-nlp", "cybersecurity-networks"]
+    },
+    {
+      "id": "pub-ead-eb",
+      "kind": {
+        "en": "Journal Article",
+        "pt-BR": "Artigo em Periódico"
+      },
+      "title": {
+        "en": "Adult Education in the Brazilian Army's Regular Distance Learning System",
+        "pt-BR": "Educação de adultos no sistema de ensino regular à distância do Exército Brasileiro"
+      },
+      "authors": "Carlos Eduardo de Lima Joaquim",
+      "venue": {
+        "en": "Brazilian Army Educational Research",
+        "pt-BR": "Pesquisa Educacional do Exército Brasileiro"
+      },
+      "year": 2018,
+      "url": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "workAreaIds": ["leadership-defense"]
+    },
+    {
+      "id": "pub-ricam-siae",
+      "kind": {
+        "en": "Journal Article",
+        "pt-BR": "Artigo em Periódico"
+      },
+      "title": {
+        "en": "Integrated School Evaluation System: Improvement and Deployment of Administrative, Affective, and Cognitive Modules",
+        "pt-BR": "Sistema integrado de avaliação escolar: Aprimoramento e implantação dos módulos administrativo, afetivo e cognitivo"
+      },
+      "authors": "A. Pinheiro, A. S. de Aguiar, C. R. R. Machado, C. E. de Lima Joaquim, et al.",
+      "venue": {
+        "en": "RICAM — Interdisciplinary Journal of Applied Sciences in Military Activity",
+        "pt-BR": "RICAM — Revista Interdisciplinar de Ciências Aplicadas à Atividade Militar"
+      },
+      "year": 2011,
+      "url": "https://scholar.google.com.br/citations?user=bkzHrXcAAAAJ",
+      "workAreaIds": ["software-engineering", "leadership-defense"]
+    }
+  ],
+  "languages": [
+    {
+      "id": "lang-pt",
+      "name": {
+        "en": "Portuguese",
+        "pt-BR": "Português"
+      },
+      "level": {
+        "en": "Native or Bilingual",
+        "pt-BR": "Nativo ou Bilíngue"
+      },
+      "workAreaIds": [
+        "data-engineering",
+        "machine-learning-nlp",
+        "cybersecurity-networks",
+        "software-engineering",
+        "devops-cloud",
+        "leadership-defense"
+      ]
+    },
+    {
+      "id": "lang-en",
+      "name": {
+        "en": "English",
+        "pt-BR": "Inglês"
+      },
+      "level": {
+        "en": "Native or Bilingual (CEFR C2)",
+        "pt-BR": "Nativo ou Bilíngue (CEFR C2)"
+      },
+      "workAreaIds": [
+        "data-engineering",
+        "machine-learning-nlp",
+        "cybersecurity-networks",
+        "software-engineering",
+        "devops-cloud",
+        "leadership-defense"
+      ]
+    },
+    {
+      "id": "lang-es",
+      "name": {
+        "en": "Spanish",
+        "pt-BR": "Espanhol"
+      },
+      "level": {
+        "en": "Limited Working Proficiency",
+        "pt-BR": "Proficiência Profissional Limitada"
+      },
+      "workAreaIds": ["leadership-defense", "data-engineering"]
+    },
+    {
+      "id": "lang-fr",
+      "name": {
+        "en": "French",
+        "pt-BR": "Francês"
+      },
+      "level": {
+        "en": "Elementary Proficiency",
+        "pt-BR": "Proficiência Elementar"
+      },
+      "workAreaIds": ["leadership-defense"]
+    }
+  ],
+  "testScores": [
+    {
+      "id": "score-ef-c2",
+      "title": {
+        "en": "EF English First — Level 16 Upper Advanced (CEFR C2)",
+        "pt-BR": "EF English First — Nível 16 Avançado Superior (CEFR C2)"
+      },
+      "issuer": {
+        "en": "Hult International Business School — EF Research Unit at Cambridge University",
+        "pt-BR": "Hult International Business School — EF Research Unit (Cambridge)"
+      },
+      "score": {
+        "en": "Score 98",
+        "pt-BR": "Nota 98"
+      },
+      "date": "2013-11",
+      "workAreaIds": ["data-engineering", "machine-learning-nlp", "cybersecurity-networks", "software-engineering", "devops-cloud", "leadership-defense"]
+    },
+    {
+      "id": "score-eb-eng-a",
+      "title": {
+        "en": "English Language Accreditation — Level A",
+        "pt-BR": "Habilitação no Idioma Inglês — Nível A"
+      },
+      "issuer": {
+        "en": "Brazilian Army — Western Military Command",
+        "pt-BR": "Exército Brasileiro — Comando Militar do Oeste"
+      },
+      "score": {
+        "en": "Approved",
+        "pt-BR": "Aprovado"
+      },
+      "date": "2008",
+      "workAreaIds": ["leadership-defense"]
+    },
+    {
+      "id": "score-eb-eng-b",
+      "title": {
+        "en": "English Language Accreditation — Level B",
+        "pt-BR": "Habilitação no Idioma Inglês — Nível B"
+      },
+      "issuer": {
+        "en": "Brazilian Army — 18th Logistics Battalion (18º Batalhão Logístico)",
+        "pt-BR": "Exército Brasileiro — 18º Batalhão Logístico"
+      },
+      "score": {
+        "en": "Approved",
+        "pt-BR": "Aprovado"
+      },
+      "date": "2002",
+      "workAreaIds": ["leadership-defense"]
+    }
+  ]
+}

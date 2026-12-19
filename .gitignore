@@ -1,0 +1,17 @@
+# Private LinkedIn export data
+data/
+
+# Dependencies & build outputs
+node_modules/
+dist/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Lockfiles / OS artifacts
+bun.lock
+.DS_Store
+*.log
