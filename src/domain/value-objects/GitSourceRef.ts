@@ -101,6 +101,9 @@ export class GitSourceRef {
     // Convert GitLab blob URL -> raw URL
     if (parsed.hostname === 'gitlab.com' && parsed.pathname.includes('/-/blob/')) {
       const rawPath = parsed.pathname.replace('/-/blob/', '/-/raw/');
+      if (rawPath.includes('..') || decodeURIComponent(rawPath).includes('..')) {
+        throw new Error('Invalid file path inside repository.');
+      }
       const rawUrl = `https://gitlab.com${rawPath}`;
       return new GitSourceRef(rawUrl, `gitlab:${rawPath.replace(/^\//, '')}`, inferFormatFromPath(rawPath));
     }

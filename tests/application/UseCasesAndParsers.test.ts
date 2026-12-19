@@ -92,6 +92,31 @@ describe('CompositeCurriculumParser (JSON & YAML)', () => {
       /Invalid curriculum schema/,
     );
   });
+
+  it('rejects unsafe non-http(s) URL schemes in contact and publication fields', () => {
+    const unsafeContact = JSON.parse(SAMPLE_JSON);
+    unsafeContact.profile.contact.linkedin = 'javascript:alert(1)';
+    expect(() => parser.parse(JSON.stringify(unsafeContact), 'json')).toThrow(
+      /URL must use https:\/\/ or http:\/\//,
+    );
+
+    const unsafePublication = JSON.parse(SAMPLE_JSON);
+    unsafePublication.publications = [
+      {
+        id: 'p1',
+        kind: { en: 'Paper' },
+        title: { en: 'Title' },
+        authors: 'Author',
+        venue: { en: 'Journal' },
+        year: 2025,
+        url: 'data:text/html,<script>alert(1)</script>',
+        workAreaIds: ['data-engineering'],
+      },
+    ];
+    expect(() => parser.parse(JSON.stringify(unsafePublication), 'json')).toThrow(
+      /URL must use https:\/\/ or http:\/\//,
+    );
+  });
 });
 
 describe('Application Use Cases with Fake Hexagonal Ports', () => {

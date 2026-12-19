@@ -63,13 +63,25 @@ const CertificationSchema = z.object({
   workAreaIds: z.array(z.string().min(1)).min(1),
 });
 
+const SafeHttpUrlSchema = z
+  .string()
+  .url()
+  .refine((value) => {
+    try {
+      const protocol = new URL(value).protocol;
+      return protocol === 'https:' || protocol === 'http:';
+    } catch {
+      return false;
+    }
+  }, 'URL must use https:// or http://.');
+
 const ProjectSchema = z.object({
   id: z.string().min(1),
   title: LocalizedTextSchema,
   role: LocalizedTextSchema,
   description: LocalizedTextSchema,
   technologies: z.array(z.string().min(1)).default([]),
-  url: z.string().url().optional(),
+  url: SafeHttpUrlSchema.optional(),
   workAreaIds: z.array(z.string().min(1)).min(1),
 });
 
@@ -80,7 +92,7 @@ const PublicationSchema = z.object({
   authors: z.string().min(1),
   venue: LocalizedTextSchema,
   year: z.number().int().min(1950).max(2100),
-  url: z.string().url().optional(),
+  url: SafeHttpUrlSchema.optional(),
   workAreaIds: z.array(z.string().min(1)).min(1),
 });
 
@@ -112,10 +124,10 @@ const CurriculumDocumentSchema = z.object({
       email: z.string().email().optional(),
       phone: z.string().optional(),
       location: LocalizedTextSchema,
-      linkedin: z.string().url().optional(),
-      github: z.string().url().optional(),
-      scholar: z.string().url().optional(),
-      lattes: z.string().url().optional(),
+      linkedin: SafeHttpUrlSchema.optional(),
+      github: SafeHttpUrlSchema.optional(),
+      scholar: SafeHttpUrlSchema.optional(),
+      lattes: SafeHttpUrlSchema.optional(),
     }),
   }),
   workAreas: z.array(WorkAreaSchema).min(1),

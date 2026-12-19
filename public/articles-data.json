@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "sources": {
+    "substackFeedUrl": "",
+    "linkedinProfileUrl": "https://www.linkedin.com/in/eduardodelima/"
+  },
+  "articles": [
+    {
+      "id": "article-engineering-notebook",
+      "slug": "engineering-notebook-and-multi-source-writing",
+      "title": "Why I Keep My Career Record and Technical Writing in One Open Repository",
+      "excerpt": "How a static Git-backed architecture keeps a living curriculum, native Markdown essays, Substack dispatches, and curated LinkedIn notes unified without databases or vendor lock-in.",
+      "publishedAt": "2026-12-19",
+      "source": "native",
+      "sourceLabel": "Notebook",
+      "language": "en",
+      "tags": ["Data Engineering", "Architecture", "Writing"],
+      "featured": true,
+      "hidden": true,
+      "readMinutes": 3,
+      "bodyMarkdown": "Over two decades working across **Data Engineering**, **Cybersecurity**, and **Public-Sector Software Systems**, the hardest part of sharing technical knowledge is rarely the writing itself—it is keeping everything organized in a place you truly own.\n\n## One Canonical Source of Truth\n\nInstead of scattering updates across disconnected PDFs and proprietary dashboards, this site reads directly from versioned JSON files hosted in Git:\n\n- **Curriculum data** powers the interactive CV studio, grand-area filters, live multilingual view, and tailored A4 / US Letter PDF exports.\n- **Writing index** brings together original Markdown essays, peer-reviewed research publications, Substack newsletters, and selected LinkedIn posts.\n\n> Simple static files scale effortlessly on GitHub Pages, survive platform changes, and stay readable years later.\n\n## Bringing Multiple Sources Together\n\nEach platform plays a distinct role in technical publishing:\n\n1. **Native Essays** live directly in this repository and open in a distraction-free reader.\n2. **Substack Posts** expose a public RSS feed that can be pulled into the catalog automatically with the included sync script.\n3. **LinkedIn Posts** are curated intentionally with concise excerpts and direct links to the original conversation.\n4. **Peer-Reviewed Research** flows automatically from the Curriculum dataset so publications never need to be entered twice.\n\nUse the **Add or Sync Post** panel on the Articles page to draft new entries locally, test how they read, and export an updated `articles-data.json` whenever you are ready to publish to GitHub."
+    }
+  ]
+}

@@ -171,6 +171,10 @@ export function useCurriculumStudio() {
     setSelection((prev) => prev.toggleArea(areaId));
   }, []);
 
+  const selectOnlyArea = useCallback((areaId: string) => {
+    setSelection((prev) => prev.selectOnlyArea(areaId));
+  }, []);
+
   const clearAreas = useCallback(() => {
     setSelection((prev) => prev.clearAreas());
   }, []);
@@ -196,7 +200,7 @@ export function useCurriculumStudio() {
   }, []);
 
   const exportPdf = useCallback(
-    (templateOverride?: PdfTemplateId) => {
+    (templateOverride?: PdfTemplateId, silent = false) => {
       if (!curriculum) return;
       const resolvedTemplate = templateOverride ?? pdfTemplate;
       container.exportPdf.execute({
@@ -209,12 +213,14 @@ export function useCurriculumStudio() {
           focusPrefix: dictionary.sheet.focusPrefix,
         },
       });
-      notify(
-        'success',
-        resolvedTemplate === 'us-resume'
-          ? dictionary.feedback.usResumeExported
-          : dictionary.feedback.pdfExported,
-      );
+      if (!silent) {
+        notify(
+          'success',
+          resolvedTemplate === 'us-resume'
+            ? dictionary.feedback.usResumeExported
+            : dictionary.feedback.pdfExported,
+        );
+      }
     },
     [container, curriculum, dictionary, locale, notify, pdfTemplate, selection],
   );
@@ -244,21 +250,10 @@ export function useCurriculumStudio() {
 
     const printSucceeded = !printThrew && (beforePrintFired || elapsedMs >= 250);
     if (!printSucceeded) {
-      if (curriculum) {
-        container.exportPdf.execute({
-          curriculum,
-          selection,
-          locale,
-          template: pdfTemplate,
-          sectionLabels: {
-            ...dictionary.sections,
-            focusPrefix: dictionary.sheet.focusPrefix,
-          },
-        });
-      }
+      exportPdf(pdfTemplate, true);
       notify('success', dictionary.feedback.printBlockedFallback);
     }
-  }, [container, curriculum, dictionary, locale, notify, pdfTemplate, selection]);
+  }, [dictionary.feedback.printBlockedFallback, exportPdf, notify, pdfTemplate]);
 
   const downloadCanonicalDataset = useCallback(
     (format: DataFormat) => {
@@ -280,6 +275,7 @@ export function useCurriculumStudio() {
   );
 
   return {
+    container,
     curriculum,
     projection,
     sourceLabel,
@@ -304,6 +300,7 @@ export function useCurriculumStudio() {
     loadFromGitRepository,
     translateMissingEntries,
     toggleArea,
+    selectOnlyArea,
     clearAreas,
     toggleEntry,
     clearManualOverrides,
@@ -315,5 +312,6 @@ export function useCurriculumStudio() {
     printDocument,
     usLengthEstimate,
     downloadCanonicalDataset,
+    notify,
   };
 }

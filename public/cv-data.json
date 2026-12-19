@@ -10,8 +10,8 @@
     },
     "summaryParagraphs": [
       {
-        "en": "Brazilian Army officer with over 25 years of progressive technology experience across Data Engineering, Data Science, Cybersecurity, Software Engineering, and DevOps. Currently serving at the Ministry of Defense (Project BIEG), leading the architecture and implementation of scalable ETL pipelines, Data Warehouses, and Data Marts that support strategic decision-making in inter-institutional environments.",
-        "pt-BR": "Oficial do Exército Brasileiro com mais de 25 anos de experiência progressiva em Engenharia de Dados, Ciência de Dados, Cibersegurança, Engenharia de Software e DevOps. Atualmente atua no Ministério da Defesa (Projeto BIEG), liderando a arquitetura e implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais."
+        "en": "Brazilian Army officer with over 25 years of progressive technology experience across Data Engineering, Data Science, Cybersecurity, Software Engineering, and DevOps. Currently serving at the Ministry of Defense (Project Delfos, evolved from BIEG), leading the architecture and implementation of scalable ETL pipelines, Data Warehouses, and Data Marts that support strategic decision-making in inter-institutional environments.",
+        "pt-BR": "Oficial do Exército Brasileiro com mais de 25 anos de experiência progressiva em Engenharia de Dados, Ciência de Dados, Cibersegurança, Engenharia de Software e DevOps. Atualmente atua no Ministério da Defesa (Projeto Delfos, evolução do BIEG), liderando a arquitetura e implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais."
       },
       {
         "en": "Holds a Master of Science in Computer Science (Data Science / NLP) from the University of Brasília (UnB), a Bachelor's in Computer Information Systems (UFMS), and postgraduate specializations in Cryptography & Network Security (UFF) and Military Sciences (EsAO / EsAEx). Combines hands-on technical rigor in Python, Oracle Autonomous Database, OCI, AWS, Kubernetes, React, and Java with multidisciplinary leadership and data governance.",
@@ -105,8 +105,8 @@
         "pt-BR": "Engenheiro de Dados & Desenvolvedor Python"
       },
       "organization": {
-        "en": "Ministry of Defense (Ministério da Defesa) — Project BIEG",
-        "pt-BR": "Ministério da Defesa — Projeto BIEG"
+        "en": "Ministry of Defense (Ministério da Defesa) — Project Delfos",
+        "pt-BR": "Ministério da Defesa — Projeto Delfos"
       },
       "location": {
         "en": "Brasília, Federal District, Brazil",
@@ -117,8 +117,8 @@
         "end": null
       },
       "description": {
-        "en": "Leads the design and implementation of scalable ETL data pipelines, Data Warehouses, and Data Marts supporting strategic defense analytics in multicultural and inter-institutional environments.",
-        "pt-BR": "Lidera o projeto e a implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais."
+        "en": "Leads the design and implementation of scalable ETL data pipelines, Data Warehouses, and Data Marts supporting strategic defense analytics in multicultural and inter-institutional environments within Project Delfos (evolved from Project BIEG).",
+        "pt-BR": "Lidera o projeto e a implementação de pipelines ETL escaláveis, Data Warehouses e Data Marts para apoio à decisão estratégica em ambientes interinstitucionais no Projeto Delfos (evolução do Projeto BIEG)."
       },
       "highlights": [
         {
@@ -1136,18 +1136,18 @@
   ],
   "projects": [
     {
-      "id": "proj-bieg",
+      "id": "proj-delfos",
       "title": {
-        "en": "Project BIEG — Strategic Defense Business Intelligence & Data Platform",
-        "pt-BR": "Projeto BIEG — Plataforma Estratégica de Inteligência e Dados de Defesa"
+        "en": "Project Delfos — Strategic Defense Business Intelligence & Data Platform",
+        "pt-BR": "Projeto Delfos — Plataforma Estratégica de Inteligência e Dados de Defesa"
       },
       "role": {
         "en": "Lead Data Engineer & Python Developer",
         "pt-BR": "Engenheiro de Dados Líder & Desenvolvedor Python"
       },
       "description": {
-        "en": "Inter-institutional data warehousing, ETL orchestration, and strategic analytics infrastructure serving senior decision-makers at the Ministry of Defense.",
-        "pt-BR": "Infraestrutura interinstitucional de Data Warehouse, orquestração ETL e análises estratégicas para apoio à alta gestão no Ministério da Defesa."
+        "en": "Inter-institutional data warehousing, ETL orchestration, and strategic analytics infrastructure serving senior decision-makers at the Ministry of Defense. Evolved from Project BIEG.",
+        "pt-BR": "Infraestrutura interinstitucional de Data Warehouse, orquestração ETL e análises estratégicas para apoio à alta gestão no Ministério da Defesa. Evolução do Projeto BIEG."
       },
       "technologies": ["Python", "Oracle Autonomous Database", "OCI", "ETL", "Data Governance"],
       "workAreaIds": ["data-engineering", "devops-cloud", "leadership-defense"]

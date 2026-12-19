@@ -1,6 +1,6 @@
 {
   "name": "carlos-eduardo-portfolio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,8 @@
     "start": "vite preview --host 0.0.0.0 --port 3000",
     "build": "vite build",
     "lint": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "sync-substack": "node scripts/sync-substack.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
