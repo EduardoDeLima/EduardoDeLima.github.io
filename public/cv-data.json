@@ -156,8 +156,8 @@
       },
       "highlights": [
         {
-          "en": "Managed the corporate MicroStrategy BI environment and engineered Data Warehouses and Pentaho/Python ETL pipelines paired with Power BI analytics.",
-          "pt-BR": "Gerenciou o ambiente corporativo MicroStrategy e desenvolveu Data Warehouses e pipelines ETL em Pentaho/Python integrados a análises em Power BI."
+          "en": "Managed the corporate MicroStrategy BI environment and engineered Data Warehouses and Pentaho/Python ETL pipelines supporting MicroStrategy analytics.",
+          "pt-BR": "Gerenciou o ambiente corporativo MicroStrategy e desenvolveu Data Warehouses e pipelines ETL em Pentaho/Python integrados a análises no MicroStrategy."
         },
         {
           "en": "Built and evolved the Tupã System using Python, React, Next.js, and Node.js alongside statistical modeling and pattern recognition.",
